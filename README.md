@@ -1,7 +1,6 @@
 ## Hi there 👋 I´m Alexandra Condori
 
 I am interested in **Statistic spatial, time series, epidemiology** 
-Here are some ideas to get you started:
 
 - 🔭 I’m currently studying Master on **Universidade de Brasilia**
 
